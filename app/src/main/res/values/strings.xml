@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My Phone</string>
+    <string name="phone_name">Samsung Galaxy S22 Ultra 5G </string>
+    <string name="phone_price">341$</string>
+    <string name="phone_desc">228g / 229g (mmWave), 8.9mm thickness
+Android 12, up to 4 major upgrades
+128GB/256GB/1TB storage, no card slot</string>
+    <string name="memory">8/128GB RAM</string>
+    <string name="camera">108MP</string>
+    <string name="bookmark">Bookmark</string>
+</resources>
